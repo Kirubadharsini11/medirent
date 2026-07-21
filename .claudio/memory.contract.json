@@ -1,0 +1,516 @@
+{
+  "version": "1",
+  "workspaceId": "b4493a4d4dd9eb7c",
+  "workspaceName": "medirent",
+  "enabled": true,
+  "updatedAt": "2026-07-21T17:46:24.104Z",
+  "detectedStack": {
+    "languages": [
+      "JavaScript/TypeScript"
+    ],
+    "frameworks": [
+      "React",
+      "Express"
+    ],
+    "packageManager": "npm",
+    "uiLibraries": [],
+    "orm": [
+      "Mongoose"
+    ],
+    "authLibraries": [],
+    "validationLibraries": [],
+    "paymentLibraries": [],
+    "testTools": [],
+    "scripts": {
+      "medirent/client/start": "react-scripts start",
+      "medirent/client/build": "react-scripts build",
+      "medirent/client/test": "react-scripts test",
+      "medirent/server/start": "node server.js",
+      "medirent/server/dev": "nodemon server.js",
+      "medirent/server/seed": "node utils/seed.js"
+    },
+    "importantDirs": [
+      "medirent/client",
+      "medirent/server"
+    ],
+    "sensitiveFiles": []
+  },
+  "sections": {
+    "stack": [],
+    "packageManager": [],
+    "architectureRules": [],
+    "codingConventions": [],
+    "sensitiveFiles": [
+      {
+        "id": "1671446c40a0e199",
+        "text": "Admin area: medirent/client/src/pages/admin/Categories.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/admin/Categories.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "dc9c710f17baa673",
+        "text": "Admin area: medirent/client/src/pages/admin/Dashboard.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/admin/Dashboard.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "5bb1dedd7776c19c",
+        "text": "Admin area: medirent/client/src/pages/admin/Reports.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/admin/Reports.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "5b27f16d233520f3",
+        "text": "Admin area: medirent/client/src/pages/admin/Users.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/admin/Users.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "8af2b21fe0a65c34",
+        "text": "Auth code: medirent/client/src/pages/auth/Forgot.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/auth/Forgot.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "4c586307ba544495",
+        "text": "Auth code: medirent/client/src/pages/auth/Login.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/auth/Login.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "d94beae84f6ec3e2",
+        "text": "Auth code: medirent/client/src/pages/auth/Register.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/auth/Register.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "ee9e9365e80369db",
+        "text": "Auth code: medirent/client/src/pages/auth/Reset.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/auth/Reset.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "1edf7998777a53b8",
+        "text": "Dashboard area: medirent/client/src/pages/hospital/Dashboard.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/hospital/Dashboard.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "b22e5313061388a2",
+        "text": "Dashboard area: medirent/client/src/pages/supplier/Dashboard.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/src/pages/supplier/Dashboard.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "6acbd050bcfb8d58",
+        "text": "Environment file: medirent/server/.env",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/.env"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "ed8974872f6c41a6",
+        "text": "Environment file: medirent/server/.env.example",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/.env.example"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+      },
+      {
+        "id": "1028af015424b8d1",
+        "text": "Auth code: medirent/server/controllers/auth.controller.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/controllers/auth.controller.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      },
+      {
+        "id": "32a63f04a906daa0",
+        "text": "Auth code: medirent/server/middleware/auth.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/middleware/auth.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      },
+      {
+        "id": "32252a87c31afcb4",
+        "text": "Auth code: medirent/server/routes/auth.routes.js",
+        "kind": "risk",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/routes/auth.routes.js"
+        },
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      }
+    ],
+    "forbiddenActions": [
+      {
+        "id": "4178042669a1e3c7",
+        "text": "Never log or commit values for env names: JWT_SECRET.",
+        "kind": "constraint",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      }
+    ],
+    "allowedCommands": [
+      {
+        "id": "ed5609fd49819844",
+        "text": "npm run start (in medirent/client) -> react-scripts start",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/package.json"
+        },
+        "appliesTo": [
+          "medirent/client"
+        ],
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      },
+      {
+        "id": "c5741029a1bea5df",
+        "text": "npm run build (in medirent/client) -> react-scripts build",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/package.json"
+        },
+        "appliesTo": [
+          "medirent/client"
+        ],
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      },
+      {
+        "id": "e236b2ab98bea4f3",
+        "text": "npm run test (in medirent/client) -> react-scripts test",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/client/package.json"
+        },
+        "appliesTo": [
+          "medirent/client"
+        ],
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      },
+      {
+        "id": "0eacbd54fa18eaa6",
+        "text": "npm run start (in medirent/server) -> node server.js",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/package.json"
+        },
+        "appliesTo": [
+          "medirent/server"
+        ],
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      },
+      {
+        "id": "96ac6c810a6df0ef",
+        "text": "npm run dev (in medirent/server) -> nodemon server.js",
+        "kind": "command",
+        "source": "repo_detected",
+        "confidence": "confirmed",
+        "scope": "workspace",
+        "evidence": {
+          "file": "medirent/server/package.json"
+        },
+        "appliesTo": [
+          "medirent/server"
+        ],
+        "lastVerifiedAt": "2026-07-21T17:46:24.104Z"
+      }
+    ],
+    "businessRules": [],
+    "integrationRules": [],
+    "testingExpectations": [],
+    "agentInstructions": [],
+    "openQuestions": []
+  },
+  "packages": [
+    {
+      "path": "medirent/client",
+      "name": "medirent-client",
+      "detectedStack": {
+        "languages": [
+          "JavaScript/TypeScript"
+        ],
+        "frameworks": [
+          "React"
+        ],
+        "packageManager": "npm",
+        "uiLibraries": [],
+        "orm": [],
+        "authLibraries": [],
+        "validationLibraries": [],
+        "paymentLibraries": [],
+        "testTools": [],
+        "scripts": {
+          "start": "react-scripts start",
+          "build": "react-scripts build",
+          "test": "react-scripts test"
+        },
+        "importantDirs": [
+          "src"
+        ],
+        "sensitiveFiles": []
+      },
+      "items": [
+        {
+          "id": "medirent/client:fact:Project name: medirent-client",
+          "text": "Project name: medirent-client",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/client/package.json"
+          },
+          "appliesTo": [
+            "medirent/client"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/client:fact:Framework detected: React.",
+          "text": "Framework detected: React.",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/client/package.json"
+          },
+          "appliesTo": [
+            "medirent/client"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/client:command:npm run start -> react-scripts start",
+          "text": "npm run start -> react-scripts start",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/client/package.json"
+          },
+          "appliesTo": [
+            "medirent/client"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/client:command:npm run build -> react-scripts build",
+          "text": "npm run build -> react-scripts build",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/client/package.json"
+          },
+          "appliesTo": [
+            "medirent/client"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/client:command:npm run test -> react-scripts test",
+          "text": "npm run test -> react-scripts test",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/client/package.json"
+          },
+          "appliesTo": [
+            "medirent/client"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        }
+      ]
+    },
+    {
+      "path": "medirent/server",
+      "name": "medirent-server",
+      "detectedStack": {
+        "languages": [
+          "JavaScript/TypeScript"
+        ],
+        "frameworks": [
+          "Express"
+        ],
+        "packageManager": "npm",
+        "uiLibraries": [],
+        "orm": [
+          "Mongoose"
+        ],
+        "authLibraries": [],
+        "validationLibraries": [],
+        "paymentLibraries": [],
+        "testTools": [],
+        "scripts": {
+          "start": "node server.js",
+          "dev": "nodemon server.js",
+          "seed": "node utils/seed.js"
+        },
+        "importantDirs": [],
+        "sensitiveFiles": []
+      },
+      "items": [
+        {
+          "id": "medirent/server:fact:Project name: medirent-server",
+          "text": "Project name: medirent-server",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/server/package.json"
+          },
+          "appliesTo": [
+            "medirent/server"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/server:fact:Framework detected: Express.",
+          "text": "Framework detected: Express.",
+          "kind": "fact",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/server/package.json"
+          },
+          "appliesTo": [
+            "medirent/server"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/server:command:npm run start -> node server.js",
+          "text": "npm run start -> node server.js",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/server/package.json"
+          },
+          "appliesTo": [
+            "medirent/server"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        },
+        {
+          "id": "medirent/server:command:npm run dev -> nodemon server.js",
+          "text": "npm run dev -> nodemon server.js",
+          "kind": "command",
+          "source": "repo_detected",
+          "confidence": "confirmed",
+          "scope": "package",
+          "evidence": {
+            "file": "medirent/server/package.json"
+          },
+          "appliesTo": [
+            "medirent/server"
+          ],
+          "lastVerifiedAt": "2026-07-21T17:46:24.103Z"
+        }
+      ]
+    }
+  ]
+}

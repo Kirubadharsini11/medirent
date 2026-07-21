@@ -1,0 +1,11 @@
+const router = require('express').Router();
+const c = require('../controllers/rental.controller');
+const { requireAuth } = require('../middleware/auth');
+router.use(requireAuth);
+router.post('/', c.create);
+router.get('/', c.list);
+router.get('/:id', c.get);
+router.patch('/:id/status', c.setStatus);
+router.post('/:id/return', c.requestReturn);
+router.post('/:id/extend', c.extend);
+module.exports = router;
