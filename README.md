@@ -26,23 +26,4 @@ Tech Stack
 | **Authentication** | JSON Web Tokens (JWT)[cite: 1] |
 
 System Architecture
-
-
-  [ Hospital / Clinic ]        [ Equipment Supplier ]        [ Admin ]
-            │                            │                      │
-            └────────────────────────────┼──────────────────────┘
-                                         ▼
-                                [ Angular Frontend ]
-                                         │
-                                   (HTTP / REST API)
-                                         ▼
-                            [ Node.js + Express Backend ]
-                                         │
-                       ┌─────────────────┴─────────────────┐
-                       ▼                                   ▼
-              (JWT Authentication)                 (Business Logic)
-                       │                                   │
-                       └─────────────────┬─────────────────┘
-                                         ▼
-                                 [ MongoDB Database ]
-                        (Users, Equipment, Bookings, HEEN)
+<img width="1024" height="492" alt="image" src="https://github.com/user-attachments/assets/07ce2e75-79e8-4c8b-8535-d1fe3c76b6e0" />
