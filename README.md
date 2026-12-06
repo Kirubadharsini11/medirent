@@ -26,4 +26,25 @@ Tech Stack
 | **Authentication** | JSON Web Tokens (JWT) |
 
 System Architecture
-<img width="1024" height="492" alt="image" src="https://github.com/user-attachments/assets/07ce2e75-79e8-4c8b-8535-d1fe3c76b6e0" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ff4e4395-2175-4015-a481-38d415084927" />
+
+Working Process
+1. User Registration: Hospitals, clinics, suppliers, and administrators register and log in to the MediRent system.
+2. Equipment Search: Hospitals and clinics search for available medical equipment.
+3. Equipment Listing: Suppliers add equipment details, rental prices, and availability.
+4. Booking: Users select the required equipment and submit a rental request.
+5. Booking Management: The system processes booking requests and manages rental details.
+6. Database Storage: User, equipment, booking, and rental information are stored in MongoDB.
+7. Admin Management: The administrator manages users, suppliers, equipment, and bookings.
+
+Future Enhancements
+1. Online Payment Integration: Add secure online payment options for equipment rentals.
+2. AI-Based Recommendations: Recommend suitable medical equipment based on user requirements.
+3. Live Equipment Tracking: Track the location and availability of rented equipment.
+4. Mobile Application: Develop an Android and iOS application for easy access.
+5. Automated Notifications: Send SMS and email alerts for booking confirmations, returns, and due dates.
+6. Equipment Maintenance: Add maintenance schedules and condition reports for medical equipment.
+
+Conclusion
+MediRent provides a simple and efficient platform for renting medical equipment. It connects hospitals, clinics, and medical equipment suppliers in one system. It reduces the difficulty of finding and managing medical equipment while improving availability, accessibility, and resource utilization. In the future, additional technologies can make the system more reliable and user-friendly.
+
